@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039497423348",
+    "project_id": "devtasks-a2b09",
+    "storage_bucket": "devtasks-a2b09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039497423348:android:d59b0d50bd10176a0f31a1",
+        "android_client_info": {
+          "package_name": "com.adilson.devtasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrwLOeatc9StUdpQsjqRCPwKkRgP7XoWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
